@@ -1,0 +1,14 @@
+#include <stdio.h>
+int main() 
+{
+   int N=printf("enter a binary number: ");
+  scanf("%d",&N);
+  int base=1,res=0;
+  while(N!=0)
+  {
+      res=res+N%10*base;
+      N=N/10;
+      base=base*2;
+  }
+  printf("%d",res);
+}
